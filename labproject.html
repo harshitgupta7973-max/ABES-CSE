@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #d9efff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 15px;
+        }
+
+        /* Main Heading */
+        .heading {
+            background-color: #1877d2;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        /* Profile Card */
+        .profile-card {
+            width: 350px;
+            background-color: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        /* Profile Image */
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        /* Student Name */
+        .name {
+            background-color: #1877d2;
+            color: white;
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* Student Details */
+        .details {
+            text-align: left;
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        .details p {
+            margin: 15px 0;
+            color: #444;
+            font-size: 15px;
+        }
+
+        /* About Me Heading Button */
+        .about h3 {
+            background-color: #1877d2;
+            color: white;
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        /* About Me Description */
+        .about p {
+            background-color: #f0f8ff;
+            color: #555;
+            padding: 15px;
+            border-radius: 8px;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 400px) {
+            .profile-card {
+                width: 100%;
+            }
+
+            .heading {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 class="heading">Student Profile Card</h2>
+
+    <div class="profile-card">
+
+        <img src="https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/lnifqjtrd6gcidohqxzd"
+             alt="Student Photo" class="profile-img">
+
+        <h2 class="name">Harshit gupta
+        </h2>
+
+        <div class="details">
+            <p>🪪 &nbsp; Student Roll No. : 2026B01010766</p>
+            <p>🎓 &nbsp; Branch: CSE, ABESEC</p>
+            <p>✉️ &nbsp; Email: harshitgupta7973@gmail.com</p>
+        </div>
+
+        <div class="about">
+
+            <h3>About Me</h3>
+
+            <p>
+                I am a Computer Science Engineering student
+                who is passionate about technology, coding,
+                and learning new skills. I enjoy exploring
+                new ideas and improving my knowledge every day.
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
